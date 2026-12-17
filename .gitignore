@@ -1,0 +1,7 @@
+.*
+!.gitignore
+MBTA Project.Rproj
+outputs/
+cache/
+raw_data/
+GTFS_cache/
